@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Winline Stream Fullscreen",
+  "version": "1.0.0",
+  "description": "Adds fullscreen controls for embedded Winline streams.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://winline.by/*",
+        "https://player.ao20.com/*",
+        "https://*.ao20.com/*",
+        "https://*.cdnvideo.ru/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
